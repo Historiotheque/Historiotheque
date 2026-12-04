@@ -173,7 +173,7 @@ mysticum.
 The deliberation behind that entry is the day's center: the
 strands of the last weeks — Atmospherics, Operative
 Historiography, Painting, Noise Field Theory, the Operational
-Working Model, the Deep Archives recovery material — connect,
+Working Model, the Deep-Archives recovery material — connect,
 and the level above projects is a program, as programs are
 managed above projects: many projects at once, and that
 simultaneity itself a texture of the operation. The
