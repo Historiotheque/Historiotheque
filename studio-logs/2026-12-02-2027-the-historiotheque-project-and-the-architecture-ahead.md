@@ -106,7 +106,7 @@ belongs to the novel log.
 ΔW temp = joyful, glowing, unhurried
 
 The Retrospective was recorded. Four takes across the two
-days — Parts One through Four of the series ITERATED. The
+days — Parts One through Four of the Retrospective. The
 first cut stopped at 6:26 when storage ran out; the second,
 about twenty-seven minutes, repeats the first by design, the
 redundancy deliberate, after the opening of Fuller's
@@ -173,7 +173,7 @@ mysticum.
 The deliberation behind that entry is the day's center: the
 strands of the last weeks — Atmospherics, Operative
 Historiography, Painting, Noise Field Theory, the Operational
-Working Model, the Deep-Archives recovery material — connect,
+Working Model, The Deep Archives-Project recovery material — connect,
 and the level above projects is a program, as programs are
 managed above projects: many projects at once, and that
 simultaneity itself a texture of the operation. The
@@ -795,7 +795,7 @@ corrected package was delivered while I was uploading.
   (2026-11-24).
 - The Operational Working Model: the formal kernel, draft
   v0.1 (2026-11-24).
-- The Retrospective, ITERATED: Parts One through Four,
+- The Retrospective: Parts One through Four,
   recorded (2026-11-25 → 2026-11-26); their texts retitled
   Summer & Autumn in corrected copies (2026-12-02).
 - The Theory of Aesthetic Problems, v0.4, with its master
